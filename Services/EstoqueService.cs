@@ -4,6 +4,10 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
+using ControleEstoque.Models;
+
+namespace ControleEstoque.Services;
+
 public class EstoqueService
 {
     private readonly List<Produto> _produtos = new();

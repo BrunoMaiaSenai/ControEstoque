@@ -1,11 +1,12 @@
-﻿using ControEstoque.Models;
-using ControEstoque.Services;
+﻿using ControleEstoque.Models;
+using ControleEstoque.Services;
 using System;
 using System.Collections.Generic;
+using System.Collections.ObjectModel;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
-
+using System.Windows.Input;
 
 namespace ControleEstoque.ViewModels;
 
